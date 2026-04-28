@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Daily Post - News</title>
+</head>
+<body>
+
+    <div class="breaking-news">
+        <span class="breaking-label">BREAKING</span>
+        <marquee behavior="scroll" direction="left">
+            Global markets rally as tech sector posts record gains... || 
+            New scientific discovery suggests water on Mars may be more abundant than previously thought... || 
+            Local sports team wins championship in a stunning upset!
+        </marquee>
+    </div>
+
+    <header>
+        <h1>The Daily Post</h1>
+    </header>
+
+    <div class="container">
+        <div class="main-content">
+            
+            <!-- Main News Section -->
+            <section class="news-feed">
+                
+                <!-- Featured Article -->
+                <article class="article-card">
+                    <a href="relative_page.html" target="_self">
+                        <img src="https://picsum.photos/800/400?random=1" alt="Featured News Image" class="article-image hero-image">
+                    </a>
+                    <h2 class="article-title"><a href="relative_page.html">The Future of AI Technology Revealed at Global Summit</a></h2>
+                    <div class="meta">Published today by <i>John Doe</i></div>
+                    <div class="article-body">
+                        <p>
+                            In a stunning presentation today, tech leaders showcased the next generation of artificial intelligence.
+                            Experts claim this will revolutionize how we interact with machines. <strong>"This is a paradigm shift,"</strong> stated one lead researcher.
+                        </p>
+                        <p>
+                            We originally reported the release date as Q2, but officials have issued a correction: 
+                            <del>Expected release in Q2 2026</del> <ins>Expected release in Q4 2026</ins>.
+                        </p>
+                    </div>
+                </article>
+
+                <hr>
+
+                <!-- Secondary Article -->
+                <article class="article-card">
+                    <h2 class="article-title"><a href="#science-section">Breakthrough in Clean Energy</a></h2>
+                    <div class="meta">Science & Tech</div>
+                    <div class="article-body">
+                        <p>
+                            Scientists at the National Laboratory have made a breakthrough in solar efficiency. 
+                            The new panel design increases energy absorption by utilizing a novel chemical compound, which we will call Compound X<sub>2</sub>. 
+                            The energy output is calculated as E = mc<sup>2</sup> but applied to photon capture metrics.
+                        </p>
+                        <p>
+                            Here is a snippet of the data processing script used by the researchers:
+                        </p>
+                        <pre>
+def calculate_efficiency(photons, surface_area):
+    # Returns efficiency percentage
+    return (photons * 0.85) / surface_area
+                        </pre>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <h3>Trending Links</h3>
+                
+                <p>
+                    <b>External Resources:</b><br>
+                    <a href="https://www.reuters.com" target="_blank">Reuters News (Opens in new tab)</a><br>
+                    <a href="https://www.apnews.com" target="_blank">AP News</a>
+                </p>
+                <br>
+                <p>
+                    <b>Site Navigation:</b><br>
+                    <a href="relative_page.html">Read the Full Featured Article</a><br>
+                    <a href="#footer-section">Jump to bottom of page</a>
+                </p>
+
+            </aside>
+
+        </div>
+    </div>
+
+    <footer id="footer-section">
+        <p>The Daily Post &copy; 2026 | <a href="#top">Back to Top</a></p>
+    </footer>
+
+</body>
+</html>
